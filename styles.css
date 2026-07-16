@@ -1,0 +1,34 @@
+ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #F4AE52;
+    display: flex; /* allows the list items to be displayed in a row */
+    justify-content: center;
+
+    /*fixed navigation bar --> sticky bar instead */
+    position: sticky;
+    top: 0;
+    width: 100%;
+
+}
+
+/*silver line in between the list items*/
+ul li:not(last-child) {
+    border-right: 1px solid #bbbbbb; /* adds a silver line between the list items except last one*/
+}
+
+ul li a {
+    display:block; /*allows to specify padding, height, width, and margins to <a> */
+    color: white;
+    padding: 14px 16px; /*to add padding between each <a> element */
+    text-decoration: none; /*removes underline from the links */
+}
+ul li a:hover {
+    background-color: #DDA853; /* adds a hover effect to the links */
+}
+
+ul li a.active{
+    background-color: #FFF7C5; /* highlights current page you're in */
+}
+
